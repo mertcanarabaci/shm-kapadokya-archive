@@ -74,7 +74,10 @@ header.site nav .lang-toggle:hover { background: rgba(255, 255, 255, 0.25); }
   padding: 0 16px;
 }
 
-main { padding: 48px 0 48px; }
+/* main de .wrap sınıfını taşıdığı için düz "main" kuralı .wrap'ın
+   padding: 0 16px değerine yenilir (özgüllük). Bu yüzden main.wrap ile
+   hedeflenir: üst/alt 48px, yanlar .wrap'ın 16px'üyle aynı kalır. */
+main.wrap { padding: 48px 16px; }
 
 .banner {
   border-radius: 10px;
