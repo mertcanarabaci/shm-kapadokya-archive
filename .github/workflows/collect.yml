@@ -3,10 +3,10 @@ name: Veri topla ve arşivle
 on:
   schedule:
     # GitHub'ın planlanmış workflow'lar için en hızlı aralığı 5 dakikadır.
-    # Dakika 0'da değil 2'de başlayarak (2, 7, 12, ... 57) saat başlarındaki
-    # GitHub yük dalgasından kaçınır; bu da gecikme olasılığını azaltır.
+    # Saat başı (0, 5, 10...) yük dalgası yoğun olduğu için 2. dakikadan
+    # başlayacak şekilde zamanlandı; gecikme olasılığı daha düşük.
     # Not: schedule event best-effort'tur; yoğunlukta 5-30 dk gecikebilir.
-    - cron: "2-59/5"
+    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
   workflow_dispatch: # elle tetikleme imkânı
 
 permissions:
