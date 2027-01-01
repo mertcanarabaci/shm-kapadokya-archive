@@ -1,0 +1,44 @@
+name: Veri topla ve arşivle
+
+on:
+  schedule:
+    # Her 10 dakikada bir çalışır. GitHub yoğunlukta biraz gecikme
+    # uygulayabilir; kaynak site de bayrakları günde 1-2 kez
+    # güncellediği için 10 dk'lık aralık "neredeyse aynı zamanlı" sayılır.
+    - cron: "*/10 * * * *"
+  workflow_dispatch: # elle tetikleme imkânı
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-data
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+
+      - name: Node kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Kaynak siteyi topla
+        run: node scripts/collect.mjs
+
+      - name: Değişiklik varsa commit'le ve push'la
+        run: |
+          git config user.name "shm-collector"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then
+            echo "Veri değişikliği yok, commit atlanıyor."
+            exit 0
+          fi
+          git commit -m "veri: $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push

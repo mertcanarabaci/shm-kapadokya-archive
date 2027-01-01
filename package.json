@@ -1,0 +1,13 @@
+{
+  "name": "shm-kapadokya-archive",
+  "version": "1.0.0",
+  "description": "shmkapadokya.kapadokya.edu.tr uçuş uygunluk durumlarının otomatik arşivi (GitHub Pages + Actions)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "collect": "node scripts/collect.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kapadokya SHM Uçuş Durumu Arşivi — Güncel</title>
+  <meta name="description" content="shmkapadokya.kapadokya.edu.tr üzerindeki Kapadokya balon uçuşu uygunluk (bayrak) durumlarının otomatik ve sürekli arşivi.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎈</text></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <h1><a href="index.html">🎈 Kapadokya SHM Arşivi</a></h1>
+      <nav>
+        <a href="index.html" class="active">Güncel Durum</a>
+        <a href="tarihce.html">Geçmiş / Tarihçe</a>
+        <a href="https://shmkapadokya.kapadokya.edu.tr/" target="_blank" rel="noopener">Kaynak Site ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="banner" class="banner">Veriler yükleniyor…</div>
+
+    <h2 class="section">Sektörel Meteorolojik Değerlendirme</h2>
+    <div id="sectors" class="grid-3">
+      <p class="loading">Yükleniyor…</p>
+    </div>
+
+    <h2 class="section">İkincil Uçuş Bölge Uygunluk Durumu</h2>
+    <div id="areas" class="grid-4">
+      <p class="loading">Yükleniyor…</p>
+    </div>
+
+    <h2 class="section">Meteoroloji Verileri</h2>
+    <div id="meteo" class="card">
+      <p class="loading">Yükleniyor…</p>
+    </div>
+
+    <h2 class="section">Son Kayıtlar ve Değişiklikler</h2>
+    <div id="changes">
+      <p class="loading">Yükleniyor…</p>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>
+        Bu site bağımsız bir arşivdir; resmî kaynak
+        <a href="https://shmkapadokya.kapadokya.edu.tr/" target="_blank" rel="noopener">shmkapadokya.kapadokya.edu.tr</a>
+        adresidir. Veriler otomatik toplayıcıyla (GitHub Actions, ~10 dk'da bir) kaydedilir.
+        Yeşil bayrak durumunda nihai uçma kararı pilot ve işletme sorumluluğundadır.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
