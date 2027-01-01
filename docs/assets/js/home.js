@@ -32,7 +32,7 @@
     var cls = 'banner';
     var text = 'Bu sayfa en son <strong>' + S.fmtTRT(snapshot.capturedAt) +
       '</strong> (TSİ) kaydedilen durumu gösteriyor — <strong>' + mins +
-      ' dk önce</strong>. <span class="muted">Toplayıcı her 10 dakikada bir kontrol eder; ' +
+      ' dk önce</strong>. <span class="muted">Toplayıcı her 5 dakikada bir kontrol eder; ' +
       'SHM bayraklarındaki bir değişikliği dakikalar içinde yansıtır.</span>';
 
     if (mins > 45) {
