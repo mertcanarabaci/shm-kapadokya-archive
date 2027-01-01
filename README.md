@@ -14,10 +14,11 @@ kalıcı olarak arşivleyen** bir sistem.
 ## Nasıl çalışır?
 
 ```
-shmkapadokya.kapadokya.edu.tr
-        │  (her 5 dk, GitHub Actions cron)
-        ▼
-scripts/collect.mjs  ── ayrıştır ──►  değişiklik var mı?
+cron-job.org (her 1 dk)  ──►  GitHub workflow_dispatch  ──►  scripts/collect.mjs
+        (GitHub'ın kendi 5 dk cron'u yedektir)                    │
+                                                                  ▼
+                                              önce bayrak sürüm ucu kontrol edilir
+                                              (değişiklik yoksa ~15 sn'de çıkar)
         │                                 │ evet
         ▼                                 ▼
 docs/data/latest.json            docs/data/history/YYYY-MM.json
@@ -27,8 +28,12 @@ docs/data/index.json             docs/data/last-run.json
 GitHub Pages (docs/ klasörü)  →  index.html + tarihce.html
 ```
 
-1. **GitHub Actions** (`.github/workflows/collect.yml`) kaynak siteyi her 5 dakikada bir
-   kontrol eder (GitHub'ın planlanmış workflow'lar için tanıdığı en kısa aralık).
+1. **cron-job.org** her dakikada GitHub API'sine `workflow_dispatch` isteği atar; böylece
+   GitHub'ın planlanmış workflow'larında tanıdığı 5 dakikalık alt sınıra takılmadan
+   dakikalarca kontrol yapılır. GitHub'ın kendi 5 dakikalık cron'u yedek olarak açık kalır
+   (token'ın süresi dolarsa sistem 5 dakikalık ritme düşer, durmaz). Toplayıcı
+   `--quick` modunda önce `getpublicflagversion` ucunu kontrol eder; sürüm değişmediyse
+   ana sayfayı hiç çekmeden saniyeler içinde çıkar — kaynak siteye yük binmez.
 2. `scripts/collect.mjs` sektör/bölge bayraklarını, güncelleme & geçerlilik saatlerini,
    METAR/TAF ve meteoroloji açıklamasını ayrıştırır. Son kayıttan fark varsa yeni bir snapshot
    üretip aylık arşiv dosyasına ekler ve repoya commit'ler. Değişiklik yoksa hiçbir şey yazmaz
@@ -71,7 +76,8 @@ numarasını değiştirir; bu numara da her snapshot'a `flagVersion` alanı olar
 
 | Ne | Nerede |
 | --- | --- |
-| Kontrol sıklığı | `.github/workflows/collect.yml` → `cron: "2-59/5"` |
+| Birincil tetikleyici | cron-job.org işi (her 1 dk, GitHub `workflow_dispatch`) |
+| Yedek kontrol sıklığı | `.github/workflows/collect.yml` → `cron: "2,7,12,…,57 * * * *"` |
 | Zaman aşımı / yeniden deneme | `scripts/collect.mjs` → `FETCH_TIMEOUT_MS`, `retries` |
 | Canlılık kaydı aralığı | `scripts/collect.mjs` → `HEARTBEAT_INTERVAL_MS` |
 | Ana sayfa tazeleme süresi | `docs/assets/js/home.js` → `REFRESH_MS` |
