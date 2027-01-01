@@ -1,5 +1,8 @@
 # 🎈 Kapadokya SHM Uçuş Durumu Arşivi
 
+> **🌐 Canlı site:** [mertcanarabaci.github.io/shm-kapadokya-archive](https://mertcanarabaci.github.io/shm-kapadokya-archive/)
+> — [Geçmiş kayıtlar / Tarihçe](https://mertcanarabaci.github.io/shm-kapadokya-archive/tarihce.html)
+
 [shmkapadokya.kapadokya.edu.tr](https://shmkapadokya.kapadokya.edu.tr/) adresindeki Kapadokya
 sıcak hava balonu uçuşu uygunluk (bayrak) durumlarını **sürekli izleyen ve her değişikliği
 kalıcı olarak arşivleyen** bir sistem.
