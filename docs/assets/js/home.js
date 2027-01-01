@@ -31,6 +31,8 @@
     return html;
   }
 
+  var STALE_COLLECTOR_MINUTES = 240; // sağlık kaydı 4 saatten eskiyse akış aksamış sayılır
+
   function renderBanner(snapshot, heartbeat) {
     var banner = document.getElementById('banner');
     var mins = S.minutesAgo(snapshot.capturedAt);
@@ -41,12 +43,17 @@
       mins: mins,
     });
 
-    if (mins > 45) {
-      cls += ' warn';
-      text = S.t('banner_warn', { mins: mins, time: S.fmtTRT(snapshot.capturedAt) });
-    } else if (heartbeat && !heartbeat.ok) {
-      cls += ' warn';
-      text += S.t('banner_err', { err: S.escapeHtml(heartbeat.error || '?') });
+    // Uyarı yalnızca GERÇEK arızalarda: toplayıcı hata verdiyse ya da
+    // sağlık kaydı 4 saatten beri güncellenmediyse. Kaynak sitede değişiklik
+    // olmaması (yeni kayıt oluşmaması) normaldir; uyarı değildir.
+    if (heartbeat) {
+      if (!heartbeat.ok) {
+        cls += ' warn';
+        text += S.t('banner_err', { err: S.escapeHtml(heartbeat.error || '?') });
+      } else if (S.minutesAgo(heartbeat.at) > STALE_COLLECTOR_MINUTES) {
+        cls += ' warn';
+        text = S.t('banner_stale_collector', { mins: S.minutesAgo(heartbeat.at) });
+      }
     }
     banner.className = cls;
     banner.innerHTML = text;

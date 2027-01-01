@@ -295,6 +295,10 @@ async function main() {
     if (version !== null) {
       const previous = readJson(join(DATA_DIR, 'latest.json'), null);
       if (previous && previous.flagVersion === version) {
+        // Sağlık sinyali: arayüz "toplayıcı yaşıyor mu?" sorusunu buradan
+        // cevaplar. writeHeartbeat 2 saatte bir yazmayı sınırlar, yani
+        // dakikada bir koşsa bile commit spam'i oluşmaz.
+        writeHeartbeat({ ok: true, snapshotWritten: false });
         console.log('Hızlı kontrol: bayrak sürümü değişmemiş, tam kontrol atlandı.');
         return;
       }
