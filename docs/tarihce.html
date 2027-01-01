@@ -3,50 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Geçmiş Kayıtlar — Kapadokya SHM Arşivi</title>
-  <meta name="description" content="Kapadokya balon uçuşu uygunluk durumlarının geçmiş kayıtları; istediğiniz tarihi seçip o günkü bayrak durumlarını ve değişiklikleri görün.">
+  <title data-i18n="title_hist">Geçmiş Kayıtlar — Kapadokya SHM Arşivi</title>
+  <meta name="description" data-i18n-content="desc_hist" content="Kapadokya balon uçuşu uygunluk durumlarının geçmiş kayıtları; istediğiniz tarihi seçip o günkü bayrak durumlarını ve değişiklikleri görün.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/tarihce.html">
+  <link rel="alternate" hreflang="tr" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/tarihce.html">
+  <link rel="alternate" hreflang="en" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/tarihce.html?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/tarihce.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kapadokya SHM Arşivi">
+  <meta property="og:title" content="Geçmiş Kayıtlar — Kapadokya SHM Arşivi">
+  <meta property="og:description" content="Kapadokya balon uçuşu uygunluk durumlarının geçmiş kayıtları; istediğiniz tarihi seçip o günkü bayrak durumlarını ve değişiklikleri görün.">
+  <meta property="og:url" content="https://mertcanarabaci.github.io/shm-kapadokya-archive/tarihce.html">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎈</text></svg>">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <h1><a href="index.html">🎈 Kapadokya SHM Arşivi</a></h1>
+      <h1><a href="index.html" data-i18n="site_name">🎈 Kapadokya SHM Arşivi</a></h1>
       <nav>
-        <a href="index.html">Güncel Durum</a>
-        <a href="tarihce.html" class="active">Geçmiş / Tarihçe</a>
-        <a href="https://shmkapadokya.kapadokya.edu.tr/" target="_blank" rel="noopener">Kaynak Site ↗</a>
+        <a href="index.html" data-i18n="nav_current">Güncel Durum</a>
+        <a href="tarihce.html" class="active" data-i18n="nav_history">Geçmiş / Tarihçe</a>
+        <a href="https://shmkapadokya.kapadokya.edu.tr/" target="_blank" rel="noopener" data-i18n="nav_source">Kaynak Site ↗</a>
+        <button id="langToggle" class="lang-toggle" type="button">EN</button>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
-    <div class="banner">
+    <div class="banner" data-i18n-html="howto_hist">
       <strong>Nasıl kullanılır?</strong> Aşağıdan bir tarih seçin. O gün SHM bayraklarında
       gerçekleşen <em>her değişikliği</em> saat saat görebilirsiniz. Arşiv, toplayıcı çalışmaya
-      başlandığından beri tutulur; kaydı tutulmamış bir tarih seçilirse en son bilinen durum gösterilir.
+      başladığından beri tutulur; kaydı tutulmamış bir tarih seçilirse en son bilinen durum gösterilir.
     </div>
 
     <div class="controls">
-      <label for="date">Tarih:</label>
+      <label for="date" data-i18n="label_date">Tarih:</label>
       <input type="date" id="date">
-      <label for="month">Ay:</label>
+      <label for="month" data-i18n="label_month">Ay:</label>
       <select id="month"></select>
-      <button id="today" type="button">Bugün</button>
+      <button id="today" type="button" data-i18n="btn_today">Bugün</button>
       <label class="checkbox">
-        <input type="checkbox" id="wholeMonth"> Ayın tüm kayıtları
+        <input type="checkbox" id="wholeMonth"> <span data-i18n="label_whole_month">Ayın tüm kayıtları</span>
       </label>
     </div>
 
     <div id="summary"></div>
     <div id="timeline">
-      <p class="loading">Yükleniyor…</p>
+      <p class="loading" data-i18n="loading">Yükleniyor…</p>
     </div>
   </main>
 
   <footer class="site">
     <div class="wrap">
-      <p>
+      <p data-i18n-html="footer_hist">
         Kayıtlar <code>docs/data/history/</code> altında aylık JSON dosyalarında tutulur ve
         bu depoda saklanır. Resmî kaynak:
         <a href="https://shmkapadokya.kapadokya.edu.tr/" target="_blank" rel="noopener">shmkapadokya.kapadokya.edu.tr</a>

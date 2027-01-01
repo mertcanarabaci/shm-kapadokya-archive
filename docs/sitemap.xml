@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://mertcanarabaci.github.io/shm-kapadokya-archive/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/?lang=en"/>
+    <changefreq>hourly</changefreq>
+  </url>
+  <url>
+    <loc>https://mertcanarabaci.github.io/shm-kapadokya-archive/tarihce.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/tarihce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/tarihce.html?lang=en"/>
+    <changefreq>daily</changefreq>
+  </url>
+</urlset>

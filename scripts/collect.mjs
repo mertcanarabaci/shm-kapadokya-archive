@@ -287,6 +287,28 @@ async function main() {
   mkdirSync(DATA_DIR, { recursive: true });
   mkdirSync(HISTORY_DIR, { recursive: true });
 
+  // --quick: yalnızca bayrak sürüm ucunu (getpublicflagversion) kontrol eder.
+  // Sürüm değişmediyse ana sayfayı hiç çekmez, birkaç saniyede çıkar.
+  // Böylece dakikalarca bir tetikleyiciyle (ör. cron-job.org) çalıştırılabilir.
+  if (process.argv.includes('--quick')) {
+    const version = await fetchFlagVersion();
+    if (version !== null) {
+      const previous = readJson(join(DATA_DIR, 'latest.json'), null);
+      if (previous && previous.flagVersion === version) {
+        console.log('Hızlı kontrol: bayrak sürümü değişmemiş, tam kontrol atlandı.');
+        return;
+      }
+    } else {
+      // Sürüm ucu erişilemezse her tetiklemede tam kontroşe girmemek için
+      // son tam kontrolden bu yana en az 30 dk geçmiş olmalı.
+      const hb = readJson(join(DATA_DIR, 'last-run.json'), null);
+      if (hb && hb.ok && Date.now() - new Date(hb.at).getTime() < 30 * 60 * 1000) {
+        console.log('Hızlı kontrol: sürüm ucu yanıtsız; son tam kontrol 30 dk içinden, atlandı.');
+        return;
+      }
+    }
+  }
+
   let html;
   try {
     html = await fetchText(SOURCE_URL);

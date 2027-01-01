@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mertcanarabaci.github.io/shm-kapadokya-archive/sitemap.xml

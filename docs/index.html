@@ -3,53 +3,78 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kapadokya SHM Uçuş Durumu Arşivi — Güncel</title>
-  <meta name="description" content="shmkapadokya.kapadokya.edu.tr üzerindeki Kapadokya balon uçuşu uygunluk (bayrak) durumlarının otomatik ve sürekli arşivi.">
+  <title data-i18n="title_home">Kapadokya SHM Uçuş Durumu Arşivi — Güncel</title>
+  <meta name="description" data-i18n-content="desc_home" content="shmkapadokya.kapadokya.edu.tr üzerindeki Kapadokya balon uçuşu uygunluk (bayrak) durumlarının otomatik ve sürekli arşivi.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/">
+  <link rel="alternate" hreflang="tr" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/">
+  <link rel="alternate" hreflang="en" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://mertcanarabaci.github.io/shm-kapadokya-archive/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kapadokya SHM Arşivi">
+  <meta property="og:title" content="Kapadokya SHM Uçuş Durumu Arşivi — Güncel">
+  <meta property="og:description" content="shmkapadokya.kapadokya.edu.tr üzerindeki Kapadokya balon uçuşu uygunluk (bayrak) durumlarının otomatik ve sürekli arşivi.">
+  <meta property="og:url" content="https://mertcanarabaci.github.io/shm-kapadokya-archive/">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Kapadokya SHM Uçuş Durumu Arşivi",
+    "alternateName": "Cappadocia SHM Flight Status Archive",
+    "url": "https://mertcanarabaci.github.io/shm-kapadokya-archive/",
+    "description": "Otomatik arşiv: Kapadokya balon uçuşu uygunluk (bayrak) durumları. / Automatic archive of Cappadocia balloon flight flag statuses.",
+    "inLanguage": ["tr", "en"]
+  }
+  </script>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎈</text></svg>">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <h1><a href="index.html">🎈 Kapadokya SHM Arşivi</a></h1>
+      <h1><a href="index.html" data-i18n="site_name">🎈 Kapadokya SHM Arşivi</a></h1>
       <nav>
-        <a href="index.html" class="active">Güncel Durum</a>
-        <a href="tarihce.html">Geçmiş / Tarihçe</a>
-        <a href="https://shmkapadokya.kapadokya.edu.tr/" target="_blank" rel="noopener">Kaynak Site ↗</a>
+        <a href="index.html" class="active" data-i18n="nav_current">Güncel Durum</a>
+        <a href="tarihce.html" data-i18n="nav_history">Geçmiş / Tarihçe</a>
+        <a href="https://shmkapadokya.kapadokya.edu.tr/" target="_blank" rel="noopener" data-i18n="nav_source">Kaynak Site ↗</a>
+        <button id="langToggle" class="lang-toggle" type="button">EN</button>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
-    <div id="banner" class="banner">Veriler yükleniyor…</div>
+    <div id="banner" class="banner" data-i18n="loading">Veriler yükleniyor…</div>
 
-    <h2 class="section">Sektörel Meteorolojik Değerlendirme</h2>
+    <h2 class="section" data-i18n="sec_sectors">Sektörel Meteorolojik Değerlendirme</h2>
     <div id="sectors" class="grid-3">
-      <p class="loading">Yükleniyor…</p>
+      <p class="loading" data-i18n="loading">Yükleniyor…</p>
     </div>
 
-    <h2 class="section">İkincil Uçuş Bölge Uygunluk Durumu</h2>
+    <h2 class="section" data-i18n="sec_areas">İkincil Uçuş Bölge Uygunluk Durumu</h2>
     <div id="areas" class="grid-4">
-      <p class="loading">Yükleniyor…</p>
+      <p class="loading" data-i18n="loading">Yükleniyor…</p>
     </div>
 
-    <h2 class="section">Meteoroloji Verileri</h2>
+    <h2 class="section" data-i18n="sec_meteo">Meteoroloji Verileri</h2>
     <div id="meteo" class="card">
-      <p class="loading">Yükleniyor…</p>
+      <p class="loading" data-i18n="loading">Yükleniyor…</p>
     </div>
 
-    <h2 class="section">Son Kayıtlar ve Değişiklikler</h2>
+    <h2 class="section" data-i18n="sec_changes">Son Kayıtlar ve Değişiklikler</h2>
     <div id="changes">
-      <p class="loading">Yükleniyor…</p>
+      <p class="loading" data-i18n="loading">Yükleniyor…</p>
     </div>
   </main>
 
   <footer class="site">
     <div class="wrap">
-      <p>
+      <p data-i18n-html="footer_home">
         Bu site bağımsız bir arşivdir; resmî kaynak
         <a href="https://shmkapadokya.kapadokya.edu.tr/" target="_blank" rel="noopener">shmkapadokya.kapadokya.edu.tr</a>
-        adresidir. Veriler otomatik toplayıcıyla (GitHub Actions, ~5 dk'da bir) kaydedilir.
+        adresidir. Veriler otomatik toplayıcıyla düzenli aralıklarla kaydedilir.
         Yeşil bayrak durumunda nihai uçma kararı pilot ve işletme sorumluluğundadır.
       </p>
     </div>

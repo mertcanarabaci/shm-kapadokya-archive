@@ -41,13 +41,16 @@
   function fillMonthSelect(selectedKey) {
     monthSelect.innerHTML = '';
     if (!indexData || !indexData.months || !indexData.months.length) {
-      monthSelect.innerHTML = '<option value="">— kayıt yok —</option>';
+      monthSelect.innerHTML = '<option value="">' + S.t('no_records_option') + '</option>';
       return;
     }
     indexData.months.forEach(function (m) {
       var option = document.createElement('option');
       option.value = m.month;
-      option.textContent = S.monthLabel(m.month) + ' (' + m.count + ' kayıt)';
+      option.textContent = S.t('month_count', {
+        m: S.monthLabel(m.month),
+        n: m.count,
+      });
       monthSelect.appendChild(option);
     });
     if (selectedKey && findMonthMeta(selectedKey)) {
@@ -65,15 +68,13 @@
     if (!findMonthMeta(monthKey)) {
       summaryEl.innerHTML = '';
       timelineEl.innerHTML =
-        '<div class="info-box"><strong>' + dateKey + '</strong> için arşivde kayıt yok. ' +
-        'Bu ay toplayıcı çalışmaya başlamamış ya da o ay hiç kayıt değişmemiş olabilir. ' +
-        'Arşiv, toplayıcının ilk çalıştığı tarihten itibaren tutulur.</div>';
+        '<div class="info-box">' + S.t('hist_no_month_meta', { d: dateKey }) + '</div>';
       return;
     }
 
     loadMonth(monthKey).then(function (data) {
       if (!data || !data.snapshots || !data.snapshots.length) {
-        timelineEl.innerHTML = '<div class="info-box">Bu ay için kayıt bulunamadı.</div>';
+        timelineEl.innerHTML = '<div class="info-box">' + S.t('hist_no_records_month') + '</div>';
         return;
       }
       var snapshots = data.snapshots; // kronolojik (eski → yeni)
@@ -93,9 +94,7 @@
 
       if (dayItems.length) {
         summaryEl.innerHTML =
-          '<div class="info-box"><strong>' + dateKey + '</strong> tarihinde ' +
-          dayItems.length + ' kayıt değişikliği var. En yeni en üstte; her kartın içindeki ' +
-          '"Önceki kayda göre" bölümünde o andaki değişiklikler listelenir.</div>';
+          '<div class="info-box">' + S.t('hist_day_changes', { d: dateKey, n: dayItems.length }) + '</div>';
         timelineEl.innerHTML = dayItems.slice().reverse().map(function (item) {
           return renderSnapshot(item.snapshot, item.prev);
         }).join('');
@@ -111,16 +110,19 @@
       if (lastIndex === -1) {
         summaryEl.innerHTML = '';
         timelineEl.innerHTML =
-          '<div class="info-box">Seçilen tarihten önceki en son kayda kadar arşiv kapsamıyor. ' +
-          'İlk kayıt: <strong>' + S.fmtTRT(snapshots[0].capturedAt) + '</strong> (TSİ).</div>';
+          '<div class="info-box">' + S.t('hist_before_archive', {
+            t: S.fmtTRT(snapshots[0].capturedAt),
+            tsi: S.t('tsi'),
+          }) + '</div>';
         return;
       }
 
       var last = snapshots[lastIndex];
       summaryEl.innerHTML =
-        '<div class="info-box"><strong>' + dateKey + '</strong> tarihinde bayraklarında ' +
-        'kaydedilebilir bir değişiklik <strong>yok</strong>. O gün yürürlükte olan son durum ' +
-        'aşağıdadır (kaydı: <strong>' + S.fmtTRT(last.capturedAt) + '</strong>, TSİ).</div>';
+        '<div class="info-box">' + S.t('hist_no_change_day', {
+          d: dateKey,
+          t: S.fmtTRT(last.capturedAt),
+        }) + '</div>';
       var prev = lastIndex > 0 ? snapshots[lastIndex - 1] : null;
       timelineEl.innerHTML = renderSnapshot(last, prev);
     });
@@ -128,8 +130,10 @@
 
   function renderWholeMonth(snapshots, monthKey) {
     summaryEl.innerHTML =
-      '<div class="info-box"><strong>' + S.monthLabel(monthKey) + '</strong> ayındaki tüm ' +
-      'kayıtlar (' + snapshots.length + '). En yeni en üstte.</div>';
+      '<div class="info-box">' + S.t('hist_whole_month', {
+        m: S.monthLabel(monthKey),
+        n: snapshots.length,
+      }) + '</div>';
     timelineEl.innerHTML = snapshots.slice().reverse().map(function (snapshot, revIndex) {
       var realIndex = snapshots.length - 1 - revIndex;
       var prev = realIndex > 0 ? snapshots[realIndex - 1] : null;
@@ -158,8 +162,7 @@
       .catch(function (error) {
         summaryEl.innerHTML = '';
         timelineEl.innerHTML =
-          '<div class="info-box">Arşiv indeksi okunamadı: ' + S.escapeHtml(error.message) +
-          '. Henüz hiç kayıt oluşmamış olabilir.</div>';
+          '<div class="info-box">' + S.t('hist_index_error', { err: S.escapeHtml(error.message) }) + '</div>';
       });
 
     dateInput.addEventListener('change', onDateChange);

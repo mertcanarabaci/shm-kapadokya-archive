@@ -29,7 +29,11 @@ jobs:
           node-version: 22
 
       - name: Kaynak siteyi topla
-        run: node scripts/collect.mjs
+        # --quick: önce bayrak sürüm ucunu kontrol eder; değişiklik yoksa
+        # ana sayfayı çekmez ve saniyeler içinde çıkar. Böylece workflow
+        # dakikalarca bir dış tetikleyiciyle (cron-job.org → workflow_dispatch)
+        # çalıştırılsa bile kaynak siteye yük binmez.
+        run: node scripts/collect.mjs --quick
 
       - name: Değişiklik varsa commit'le ve push'la
         run: |
