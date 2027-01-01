@@ -5,7 +5,8 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "collect": "node scripts/collect.mjs"
+    "collect": "node scripts/collect.mjs",
+    "serve": "node scripts/serve.mjs"
   },
   "engines": {
     "node": ">=18"
