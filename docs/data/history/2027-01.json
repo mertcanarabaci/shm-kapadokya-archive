@@ -225,6 +225,81 @@
       "metar": "METAR LTAZ 011150Z VRB02KT CAVOK 10/M05 Q1020 RMK RWY29 VRB02KT",
       "taf": "TAF LTAZ 011040Z 0112/0212 VRB02KT CAVOK PROB30 TEMPO 0203/0207 1200 BCFG",
       "description": null
+    },
+    {
+      "capturedAt": "2027-01-01T13:01:23.227Z",
+      "source": "https://shmkapadokya.kapadokya.edu.tr/",
+      "flagVersion": "FbHM/XNemyXmxxg9MNjqmD6AFCbR8pCRkbLwe/tcnHY=",
+      "sectors": [
+        {
+          "name": "A",
+          "statusText": "SEKTÖR A UÇULMAZ",
+          "flag": "red-flag.png",
+          "status": "no-fly",
+          "text": "Meteorolojik şartların belirlenen saat aralığında uçuş için uygun olmadığı değerlendirilmiştir.",
+          "updateTime": "01.01.2027 - 07:21",
+          "validRange": "01.01.2027 - 07:30 - 14:25"
+        },
+        {
+          "name": "B",
+          "statusText": "SEKTÖR B UÇULMAZ",
+          "flag": "red-flag.png",
+          "status": "no-fly",
+          "text": "Meteorolojik şartların belirlenen saat aralığında uçuş için uygun olmadığı değerlendirilmiştir.",
+          "updateTime": "01.01.2027 - 07:21",
+          "validRange": "01.01.2027 - 07:30 - 14:25"
+        },
+        {
+          "name": "C",
+          "statusText": "SEKTÖR C UÇULMAZ",
+          "flag": "red-flag.png",
+          "status": "no-fly",
+          "text": "Meteorolojik şartların belirlenen saat aralığında uçuş için uygun olmadığı değerlendirilmiştir.",
+          "updateTime": "01.01.2027 - 07:21",
+          "validRange": "01.01.2027 - 07:30 - 14:25"
+        }
+      ],
+      "areas": [
+        {
+          "name": "2.BÖLGE",
+          "headClass": "not-fly-black",
+          "flag": "red-flag.png",
+          "status": "no-fly",
+          "text": "İkincil uçuşlar için 2.BÖLGE'nin kalkışa uygun olmadığı değerlendirilmiştir. Belirtilen saat aralığında kalkış uygunluğu talepleri alınamayacaktır.",
+          "updateTime": "01.01.2027 - 07:21",
+          "validRange": "01.01.2027 - 07:30 - 14:25"
+        },
+        {
+          "name": "3.BÖLGE",
+          "headClass": "not-fly-black",
+          "flag": "red-flag.png",
+          "status": "no-fly",
+          "text": "İkincil uçuşlar için 3.BÖLGE'nin kalkışa uygun olmadığı değerlendirilmiştir. Belirtilen saat aralığında kalkış uygunluğu talepleri alınamayacaktır.",
+          "updateTime": "01.01.2027 - 07:21",
+          "validRange": "01.01.2027 - 07:30 - 14:25"
+        },
+        {
+          "name": "4.BÖLGE",
+          "headClass": "not-fly-black",
+          "flag": "red-flag.png",
+          "status": "no-fly",
+          "text": "İkincil uçuşlar için 4.BÖLGE'nin kalkışa uygun olmadığı değerlendirilmiştir. Belirtilen saat aralığında kalkış uygunluğu talepleri alınamayacaktır.",
+          "updateTime": "01.01.2027 - 07:21",
+          "validRange": "01.01.2027 - 07:30 - 14:25"
+        },
+        {
+          "name": "5.BÖLGE",
+          "headClass": "not-fly-black",
+          "flag": "red-flag.png",
+          "status": "no-fly",
+          "text": "İkincil uçuşlar için 5.BÖLGE'nin kalkışa uygun olmadığı değerlendirilmiştir. Belirtilen saat aralığında kalkış uygunluğu talepleri alınamayacaktır.",
+          "updateTime": "01.01.2027 - 07:21",
+          "validRange": "01.01.2027 - 07:30 - 14:25"
+        }
+      ],
+      "metar": "METAR LTAZ 011250Z VRB02KT CAVOK 12/M04 Q1020 RMK RWY29 VRB01KT",
+      "taf": "TAF LTAZ 011040Z 0112/0212 VRB02KT CAVOK PROB30 TEMPO 0203/0207 1200 BCFG",
+      "description": null
     }
   ]
 }
