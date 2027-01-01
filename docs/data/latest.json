@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2027-01-01T13:01:23.227Z",
+  "capturedAt": "2027-01-01T19:01:05.871Z",
   "source": "https://shmkapadokya.kapadokya.edu.tr/",
-  "flagVersion": "FbHM/XNemyXmxxg9MNjqmD6AFCbR8pCRkbLwe/tcnHY=",
+  "flagVersion": "EJxFGEQ36dyT+SZPkK+YyQn8IB1OinJkD9xBl+5uVH4=",
   "sectors": [
     {
       "name": "A",
@@ -69,7 +69,7 @@
       "validRange": "01.01.2027 - 07:30 - 14:25"
     }
   ],
-  "metar": "METAR LTAZ 011250Z VRB02KT CAVOK 12/M04 Q1020 RMK RWY29 VRB01KT",
-  "taf": "TAF LTAZ 011040Z 0112/0212 VRB02KT CAVOK PROB30 TEMPO 0203/0207 1200 BCFG",
+  "metar": "METAR LTAZ 011850Z VRB02KT CAVOK M02/M04 Q1021 RMK RWY29 00000KT",
+  "taf": "TAF LTAZ 011640Z 0118/0218 VRB02KT CAVOK PROB30 TEMPO 0203/0207 3500 BR SCT005",
   "description": null
 }
