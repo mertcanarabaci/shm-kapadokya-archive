@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T07:46:27.807Z",
+  "updatedAt": "2027-01-02T09:20:41.347Z",
   "source": "https://shmkapadokya.kapadokya.edu.tr/",
   "months": [
     {
       "month": "2027-01",
       "file": "history/2027-01.json",
-      "count": 13,
+      "count": 14,
       "firstCapturedAt": "2027-01-01T11:30:29.411Z",
-      "lastCapturedAt": "2027-01-02T07:46:27.805Z"
+      "lastCapturedAt": "2027-01-02T09:20:41.345Z"
     }
   ]
 }
