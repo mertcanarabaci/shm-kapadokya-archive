@@ -1,34 +1,34 @@
 {
-  "capturedAt": "2027-01-02T04:12:27.100Z",
+  "capturedAt": "2027-01-02T04:23:27.466Z",
   "source": "https://shmkapadokya.kapadokya.edu.tr/",
-  "flagVersion": "y9XOnOPMK2D6s9pPXc7hzNPFHgSuoMdljmF3ecmrBXQ=",
+  "flagVersion": "g6e+agXIQqWbZTsRSAqUIqmM+BrC87L1P+Eh35vvpyg=",
   "sectors": [
     {
       "name": "A",
-      "statusText": "SEKTÖR A UÇULMAZ",
-      "flag": "red-flag.png",
-      "status": "no-fly",
-      "text": "Meteorolojik şartların belirlenen saat aralığında uçuş için uygun olmadığı değerlendirilmiştir.",
-      "updateTime": "01.01.2027 - 07:21",
-      "validRange": "01.01.2027 - 07:30 - 14:25"
+      "statusText": "SEKTÖR A UÇULUR",
+      "flag": "green-flag.png",
+      "status": "fly",
+      "text": "Meteorolojik şartların belirlenen saat aralığında uçuş için uygun olduğu değerlendirilmiştir.",
+      "updateTime": "02.01.2027 - 04:22",
+      "validRange": "02.01.2027 - 04:30 - 06:30"
     },
     {
       "name": "B",
-      "statusText": "SEKTÖR B UÇULMAZ",
-      "flag": "red-flag.png",
-      "status": "no-fly",
-      "text": "Meteorolojik şartların belirlenen saat aralığında uçuş için uygun olmadığı değerlendirilmiştir.",
-      "updateTime": "01.01.2027 - 07:21",
-      "validRange": "01.01.2027 - 07:30 - 14:25"
+      "statusText": "SEKTÖR B UÇULUR",
+      "flag": "green-flag.png",
+      "status": "fly",
+      "text": "Meteorolojik şartların belirlenen saat aralığında uçuş için uygun olduğu değerlendirilmiştir.",
+      "updateTime": "02.01.2027 - 04:22",
+      "validRange": "02.01.2027 - 04:30 - 06:30"
     },
     {
       "name": "C",
-      "statusText": "SEKTÖR C UÇULMAZ",
-      "flag": "red-flag.png",
-      "status": "no-fly",
-      "text": "Meteorolojik şartların belirlenen saat aralığında uçuş için uygun olmadığı değerlendirilmiştir.",
-      "updateTime": "01.01.2027 - 07:21",
-      "validRange": "01.01.2027 - 07:30 - 14:25"
+      "statusText": "SEKTÖR C UÇULUR",
+      "flag": "green-flag.png",
+      "status": "fly",
+      "text": "Meteorolojik şartların belirlenen saat aralığında uçuş için uygun olduğu değerlendirilmiştir.",
+      "updateTime": "02.01.2027 - 04:22",
+      "validRange": "02.01.2027 - 04:30 - 05:00"
     }
   ],
   "areas": [
@@ -38,8 +38,8 @@
       "flag": "red-flag.png",
       "status": "no-fly",
       "text": "İkincil uçuşlar için 2.BÖLGE'nin kalkışa uygun olmadığı değerlendirilmiştir. Belirtilen saat aralığında kalkış uygunluğu talepleri alınamayacaktır.",
-      "updateTime": "01.01.2027 - 07:21",
-      "validRange": "01.01.2027 - 07:30 - 14:25"
+      "updateTime": "02.01.2027 - 04:22",
+      "validRange": "02.01.2027 - 04:30 - 05:00"
     },
     {
       "name": "3.BÖLGE",
@@ -47,8 +47,8 @@
       "flag": "red-flag.png",
       "status": "no-fly",
       "text": "İkincil uçuşlar için 3.BÖLGE'nin kalkışa uygun olmadığı değerlendirilmiştir. Belirtilen saat aralığında kalkış uygunluğu talepleri alınamayacaktır.",
-      "updateTime": "01.01.2027 - 07:21",
-      "validRange": "01.01.2027 - 07:30 - 14:25"
+      "updateTime": "02.01.2027 - 04:22",
+      "validRange": "02.01.2027 - 04:30 - 05:00"
     },
     {
       "name": "4.BÖLGE",
@@ -56,8 +56,8 @@
       "flag": "red-flag.png",
       "status": "no-fly",
       "text": "İkincil uçuşlar için 4.BÖLGE'nin kalkışa uygun olmadığı değerlendirilmiştir. Belirtilen saat aralığında kalkış uygunluğu talepleri alınamayacaktır.",
-      "updateTime": "01.01.2027 - 07:21",
-      "validRange": "01.01.2027 - 07:30 - 14:25"
+      "updateTime": "02.01.2027 - 04:22",
+      "validRange": "02.01.2027 - 04:30 - 05:00"
     },
     {
       "name": "5.BÖLGE",
@@ -65,8 +65,8 @@
       "flag": "red-flag.png",
       "status": "no-fly",
       "text": "İkincil uçuşlar için 5.BÖLGE'nin kalkışa uygun olmadığı değerlendirilmiştir. Belirtilen saat aralığında kalkış uygunluğu talepleri alınamayacaktır.",
-      "updateTime": "01.01.2027 - 07:21",
-      "validRange": "01.01.2027 - 07:30 - 14:25"
+      "updateTime": "02.01.2027 - 04:22",
+      "validRange": "02.01.2027 - 04:30 - 05:00"
     }
   ],
   "metar": "METAR LTAZ 020350Z 13011KT CAVOK M00/M04 Q1021 RMK RWY29 17006KT",
