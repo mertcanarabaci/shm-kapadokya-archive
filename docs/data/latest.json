@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2027-01-02T04:57:24.289Z",
+  "capturedAt": "2027-01-02T05:07:23.111Z",
   "source": "https://shmkapadokya.kapadokya.edu.tr/",
-  "flagVersion": "6TgeSDLqpAh9vZ4g5PLKJwBhZAHwGgFZOjpdEFW+7fQ=",
+  "flagVersion": "RB36Wka/Bc7nPpWGITFDo56T2kMtupxFUF4isO6+jBg=",
   "sectors": [
     {
       "name": "A",
@@ -44,11 +44,11 @@
     {
       "name": "3.BÖLGE",
       "headClass": "not-fly-black",
-      "flag": "red-flag.png",
-      "status": "no-fly",
-      "text": "İkincil uçuşlar için 3.BÖLGE'nin kalkışa uygun olmadığı değerlendirilmiştir. Belirtilen saat aralığında kalkış uygunluğu talepleri alınamayacaktır.",
-      "updateTime": "02.01.2027 - 04:56",
-      "validRange": "02.01.2027 - 05:00 - 05:15"
+      "flag": "green-flag.png",
+      "status": "fly",
+      "text": "İkincil uçuşlar için 3.BÖLGE'nin kalkışa uygun olduğu değerlendirilmiştir. Belirtilen saat aralığında kalkış uygunluğu talepleri alınabilecektir.",
+      "updateTime": "02.01.2027 - 05:06",
+      "validRange": "02.01.2027 - 05:15 - 07:30"
     },
     {
       "name": "4.BÖLGE",
@@ -69,7 +69,7 @@
       "validRange": "02.01.2027 - 05:00 - 07:30"
     }
   ],
-  "metar": "METAR LTAZ 020420Z 13011KT CAVOK M01/M04 Q1021 RMK RWY29 18006KT",
+  "metar": "METAR LTAZ 020450Z 13011KT CAVOK M01/M04 Q1021 RMK RWY29 16006KT",
   "taf": "TAF LTAZ 012240Z 0200/0224 VRB02KT CAVOK PROB30 TEMPO 0203/0207 3500 BR SCT005",
   "description": null
 }
